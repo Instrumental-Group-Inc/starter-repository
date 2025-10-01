@@ -1,33 +1,53 @@
-import { Button, Input, Card } from "@mui/material";
-import { Typography } from "@mui/material";
+import React from "react";
+import { Button, Card, TextField, Typography, Box } from "@mui/material";
 
 const App = () => {
   return (
-    <div className="App">
-      <h1>This is a Sample React Page for Material UI</h1>
-      <Input placeholder="Enter your name" />
+    <Box
+      display="flex"
+      justifyContent="center"
+      alignItems="center"
+      minHeight="100vh"
+      bgcolor="#f5f5f5"
+    >
+      <Card
+        sx={{
+          padding: 4,
+          width: 400,
+          boxShadow: 3,
+          display: "flex",
+          flexDirection: "column",
+          gap: 2,
+        }}
+      >
+        <Typography variant="h5" align="center" gutterBottom>
+          Login to Your Account
+        </Typography>
 
-      <Card>
-        <Typography variant="h1">Hello World</Typography>
-        <Typography variant="h2">Hello World</Typography>
-        <Typography variant="h3">Hello World</Typography>
-        <Typography variant="h4">Hello World</Typography>
-        <Typography variant="h5">Hello World</Typography>
-        <Typography variant="h6">Hello World</Typography>
-        <Typography variant="subtitle1">Hello World</Typography>
-        <Typography variant="subtitle2">Hello World</Typography>
-        <Typography variant="body1">Hello World</Typography>
-        <Typography variant="body2">Hello World</Typography>
-        <Typography variant="caption">Hello World</Typography>
-        <Typography variant="overline">Hello World</Typography>
-        <Typography variant="inherit">Hello World</Typography>
-        <Typography variant="text">Hello World</Typography>
-        <Typography variant="link">Hello World</Typography>
-        <Typography variant="button">Hello World</Typography>
+        <TextField
+          label="Email"
+          variant="outlined"
+          type="email"
+          fullWidth
+          required
+        />
+        <TextField
+          label="Password"
+          variant="outlined"
+          type="password"
+          fullWidth
+          required
+        />
+
+        <Button variant="contained" color="primary" fullWidth>
+          Login
+        </Button>
+
+        <Typography variant="body2" align="center" color="textSecondary">
+          Forgot your password?
+        </Typography>
       </Card>
-
-      <Button variant="contained">Click me</Button>
-    </div>
+    </Box>
   );
 };
 
